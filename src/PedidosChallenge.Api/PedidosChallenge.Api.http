@@ -1,0 +1,6 @@
+@PedidosChallenge.Api_HostAddress = http://localhost:5280
+
+GET {{PedidosChallenge.Api_HostAddress}}/pedidos
+Accept: application/json
+
+###
